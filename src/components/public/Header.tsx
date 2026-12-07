@@ -33,7 +33,7 @@ export default function Header({ locale, ui }: { locale: Locale; ui: UiStrings }
 
   const navLinks = [
     { key: "home" as const, label: ui.nav.home },
-    { key: "projects" as const, label: ui.nav.projects },
+    // { key: "projects" as const, label: ui.nav.projects },
     { key: "about" as const, label: ui.nav.about },
     { key: "investor" as const, label: ui.nav.investor },
     { key: "contact" as const, label: ui.nav.contact },

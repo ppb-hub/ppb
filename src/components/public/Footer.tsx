@@ -48,7 +48,7 @@ export default function Footer({ locale, ui, contacts }: { locale: Locale; ui: U
           <nav aria-label={ui.footer.quickLinks}>
             <h4 className="font-semibold text-[#D4A843] mb-4 font-['Montserrat']">{ui.footer.quickLinks}</h4>
             <ul className="space-y-2">
-              <li><Link href={localizedHref(locale, "projects")} className="text-white/60 hover:text-[#D4A843] text-sm transition-colors">{ui.footer.links.allProjects}</Link></li>
+              {/* <li><Link href={localizedHref(locale, "projects")} className="text-white/60 hover:text-[#D4A843] text-sm transition-colors">{ui.footer.links.allProjects}</Link></li> */}
               <li><Link href={localizedHref(locale, "about")} className="text-white/60 hover:text-[#D4A843] text-sm transition-colors">{ui.footer.links.about}</Link></li>
               <li><Link href={localizedHref(locale, "investor")} className="text-white/60 hover:text-[#D4A843] text-sm transition-colors">{ui.footer.links.opportunities}</Link></li>
               <li><Link href={localizedHref(locale, "contact")} className="text-white/60 hover:text-[#D4A843] text-sm transition-colors">{ui.footer.links.requestInfo}</Link></li>
