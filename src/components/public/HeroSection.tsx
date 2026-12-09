@@ -118,7 +118,7 @@ export default function HeroSection({
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
             href={projectsUrl}
-            className="inline-flex items-center gap-2 bg-[#E8821A] hover:bg-[#c96d10] text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5"
+            className="inline-flex items-center gap-2 bg-[#850b0b] hover:bg-[#E8821A] text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5"
           >
             {ui.home.ctaProjects} <ArrowRight size={18} aria-hidden="true" />
           </Link>

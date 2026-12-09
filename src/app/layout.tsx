@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Portal de Projectos de Benguela",
-    locale: "pt_AO",
+    locale: "pt-AO",
     alternateLocale: ["en_GB"],
     url: "/",
     images: [{ url: "/media/hero-benguela.jpg", width: 1200, height: 630, alt: "Portal de Projectos de Benguela" }],

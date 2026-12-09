@@ -32,7 +32,7 @@ export function Btn({
   loading?: boolean;
 }) {
   const styles = {
-    primary: "bg-[#E8821A] hover:bg-[#c96d10] text-white",
+    primary: "bg-[#850b0b] hover:bg-[#E8821A] text-white text-white",
     gold: "bg-[#D4A843] hover:bg-[#e0bc6a] text-[#850b0b]",
     danger: "bg-[#E74C3C] hover:bg-[#c0392b] text-white",
     ghost: "bg-transparent hover:bg-gray-100 dark:hover:bg-white/10 text-[#850b0b] dark:text-white",

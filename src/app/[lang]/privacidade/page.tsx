@@ -22,14 +22,14 @@ const CONTENT: Record<Locale, Array<{ h: string; ps: string[] }>> = {
     {
       h: "1. Responsável pelo tratamento",
       ps: [
-        "O Portal de Projectos é gerido pelo Governo Provincial de Benguela (GPB), com sede na Governo Provincial de Benguela, Rua de Timor. Contactos: gg.gp@benguela.gov.ao.",
+        "O Portal de Projectos é gerido pelo Governo Provincial de Benguela (GPB), sediado na Rua de Timor. Contactos: gg.gp@benguela.gov.ao.",
       ],
     },
     {
       h: "2. Dados que recolhemos",
       ps: [
         "Apenas recolhemos os dados que submete voluntariamente no formulário de contacto (nome, e-mail, telefone, empresa, município, projeto de interesse e mensagem), usados exclusivamente para responder ao seu pedido.",
-        "As submissões registam ainda o carimbo temporal e o endereço IP para efeitos de prevenção de spam e abuse.",
+        "As submissões registam ainda o carimbo temporal e o endereço IP para efeitos de prevenção de spam e abusos.",
       ],
     },
     {

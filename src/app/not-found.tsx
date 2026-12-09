@@ -8,7 +8,7 @@ export default function NotFound() {
       <p className="text-gray-500 dark:text-white/60 max-w-md mb-8">
         O endereço acessado não existe ou o conteúdo foi movido.
       </p>
-      <Link href="/pt" className="px-6 py-3 bg-[#E8821A] hover:bg-[#c96d10] text-white font-semibold rounded-xl transition-colors">
+      <Link href="/pt" className="px-6 py-3 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white font-semibold rounded-xl transition-colors">
         Voltar ao Início
       </Link>
     </div>

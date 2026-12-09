@@ -60,17 +60,17 @@ export default function FeaturedCarousel({
                       {summary ? (
                         <p className="text-gray-600 dark:text-white/70 text-sm leading-relaxed mb-5 line-clamp-3">{summary}</p>
                       ) : null}
-                      <div className="mb-5">
+                      {/* <div className="mb-5">
                         <div className="flex justify-between text-sm mb-1">
                           <span className="text-gray-500 dark:text-white/60">{ui.home.executionLabel}</span>
                           <span className="font-semibold text-[#850b0b] dark:text-white">{p.progress}%</span>
                         </div>
                         <ProgressBar progress={p.progress} />
-                      </div>
+                      </div> */}
                     </div>
                     <Link
                       href={href}
-                      className="inline-flex items-center gap-2 bg-[#E8821A] hover:bg-[#c96d10] text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200 self-start"
+                      className="inline-flex items-center gap-2 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200 self-start"
                     >
                       {ui.common.seeDetails} <ArrowRight size={16} aria-hidden="true" />
                     </Link>

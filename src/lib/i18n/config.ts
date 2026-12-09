@@ -24,7 +24,7 @@ export type RouteKey = (typeof ROUTE_KEYS)[number];
 export const ROUTES: Record<Locale, Record<RouteKey, string>> = {
   pt: {
     home: "",
-    projects: "projetos",
+    projects: "projectos",
     about: "sobre",
     investor: "investidor",
     contact: "contacto",
@@ -33,7 +33,7 @@ export const ROUTES: Record<Locale, Record<RouteKey, string>> = {
   },
   en: {
     home: "",
-    projects: "projetos",
+    projects: "projectos",
     about: "sobre",
     investor: "investidor",
     contact: "contacto",
@@ -43,7 +43,7 @@ export const ROUTES: Record<Locale, Record<RouteKey, string>> = {
 };
 
 
-/** /pt/projetos, /en/projetos, ... */
+/** /pt/projectos, /en/projectos, ... */
 export function localizedHref(locale: Locale, route: RouteKey, rest = ""): string {
   const slug = ROUTES[locale][route];
   const base = `/${locale}${slug ? `/${slug}` : ""}`;

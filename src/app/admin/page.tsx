@@ -57,8 +57,8 @@ export default function AdminDashboard() {
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {[
-          { label: "Projetos publicados", value: data?.activeProjects, icon: CheckCircle2, tone: "text-[#27AE60]" },
-          { label: "Projetos (total)", value: data?.totalProjects, icon: FolderKanban, tone: "text-[#D4A843]" },
+          { label: "Projectos publicados", value: data?.activeProjects, icon: CheckCircle2, tone: "text-[#27AE60]" },
+          { label: "Projectos (total)", value: data?.totalProjects, icon: FolderKanban, tone: "text-[#D4A843]" },
           { label: "Paralisados", value: data?.stoppedProjects, icon: PauseCircle, tone: "text-[#E74C3C]" },
           { label: "Mensagens por ler", value: data?.unread, icon: Inbox, tone: "text-[#E8821A]" },
         ].map((s) => (
@@ -95,8 +95,8 @@ export default function AdminDashboard() {
         <Card title="Atalhos" actions={<Link className="text-xs text-[#E8821A] hover:underline" href="/admin/mensagens">Mensagens →</Link>}>
           <div className="grid grid-cols-2 gap-3 text-sm">
             {[
-              { href: "/admin/projetos", label: "Gerir projectos" },
-              { href: "/admin/projetos/novo", label: "Novo projeto" },
+              { href: "/admin/projectos", label: "Gerir projectos" },
+              { href: "/admin/projectos/novo", label: "Novo projeto" },
               { href: "/admin/numeros", label: "Números da home" },
               { href: "/admin/definicoes", label: "Definições do site" },
               { href: "/admin/catalogos", label: "Catálogos" },

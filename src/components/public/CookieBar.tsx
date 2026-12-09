@@ -59,7 +59,7 @@ export default function CookieBar({ locale, ui }: { locale: Locale; ui: UiString
           </button>
           <button
             onClick={() => respond({ analytics: true })}
-            className="px-5 py-2 bg-[#E8821A] hover:bg-[#c96d10] text-white text-sm font-medium rounded-md transition-colors"
+            className="px-5 py-2 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white text-sm font-medium rounded-md transition-colors"
           >
             {ui.cookies.accept}
           </button>
@@ -98,7 +98,7 @@ export default function CookieBar({ locale, ui }: { locale: Locale; ui: UiString
             </div>
             <button
               onClick={() => respond({ analytics })}
-              className="mt-4 w-full sm:w-auto px-6 py-2.5 bg-[#E8821A] hover:bg-[#c96d10] text-white text-sm font-medium rounded-xl transition-colors"
+              className="mt-4 w-full sm:w-auto px-6 py-2.5 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white text-sm font-medium rounded-xl transition-colors"
             >
               {ui.cookies.save}
             </button>

@@ -242,7 +242,7 @@ const pt: UiStrings = {
   dirName: "ltr",
   brandLine1: "Governo Provincial",
   brandLine2: "de Benguela",
-  nav: { home: "Início", projects: "Projetos", about: "Sobre a Gestão", investor: "Investidor", contact: "Contacto" },
+  nav: { home: "Início", projects: "Projectos", about: "Sobre a Gestão", investor: "Oportunidades de Investimento", contact: "Contacto" },
   search: { placeholder: "Pesquisar projectos...", aria: "Pesquisar" },
   theme: { toDark: "Alternar modo escuro", toLight: "Alternar modo claro" },
   menu: { open: "Menu", close: "Fechar menu" },
@@ -252,7 +252,7 @@ const pt: UiStrings = {
     certificate: "Certificado de Transparência 2025",
     quickLinks: "Links Rápidos",
     links: {
-      allProjects: "Todos os Projetos",
+      allProjects: "Todos os Projectos",
       about: "Sobre a Gestão",
       opportunities: "Oportunidades de Investimento",
       requestInfo: "Solicitar Informações",
@@ -298,20 +298,20 @@ const pt: UiStrings = {
     linkCopied: "Link copiado!",
     home: "Início",
     breadcrumbSep: "›",
-    projectsCount: "{n} projetos",
+    projectsCount: "{n} projectos",
   },
   home: {
-    heroBadge: "+{n} Projetos em Execução",
-    heroTitle1: "Acompanhe os Projetos que",
+    heroBadge: "+{n} Projectos em Execução",
+    heroTitle1: "Acompanhe os Projectos que",
     heroTitleAccent: " Transformam",
     heroTitle2: " Benguela",
     heroSubtitle:
       "Transparência, desenvolvimento e oportunidades de investimento nos municípios da Província de Benguela.",
-    ctaProjects: "Explorar Projetos",
+    ctaProjects: "Explorar Projectos",
     ctaContact: "Solicitar Informações",
     statsTitle: "Números da Província",
     statsSubtitle: "Investimento público em destaque",
-    featuredTitle: "Projetos Estruturantes",
+    featuredTitle: "Projectos Estruturantes",
     featuredSubtitle: "Conheça as principais obras em curso",
     executionLabel: "Execução física",
     updatesTitle: "Últimas Atualizações",
@@ -329,7 +329,7 @@ const pt: UiStrings = {
     municipalitySuffix: "{m}, Benguela",
   },
   projects: {
-    title: "Todos os Projetos",
+    title: "Todos os Projectos",
     searchPlaceholder: "Pesquisar por nome, localização ou setor...",
     filter: "Filtrar",
     filters: "Filtros",
@@ -378,7 +378,7 @@ const pt: UiStrings = {
     progressLabel: "Execução Física",
     managerContact: "Contacto do Gestor",
     requestInfo: "Solicitar Informações",
-    related: "Projetos Relacionados",
+    related: "Projectos Relacionados",
     galleryOf: "Imagem {i} de {n} do projeto",
     imageAlt: "Imagem {i} do projeto {title}",
     stages: ["Etapa 1 — Fundações e estrutura", "Etapa 2 — Execução principal", "Etapa 3 — Acabamentos"],
@@ -403,7 +403,7 @@ const pt: UiStrings = {
     videoConsentBtn: "Aceitar e carregar vídeo",
     ctaTitle: "Conheça os nossos projectos",
     ctaText: "Explore todos os projectos em curso nos municípios de Benguela.",
-    ctaButton: "Ver Projetos",
+    ctaButton: "Ver Projectos",
     fallbackTitle: "Sobre a Gestão",
     fallbackSubtitle: "O conteúdo institucional ainda não está publicado.",
   },
@@ -432,7 +432,7 @@ const pt: UiStrings = {
     sortPopular: "Mais populares",
   },
   contact: {
-    title: "Solicite Informações sobre os Projetos",
+    title: "Solicite Informações sobre os Projectos",
     subtitle:
       "Investidores, fornecedores e cidadãos podem preencher o formulário para obter esclarecimentos.",
     name: "Nome Completo",
@@ -460,7 +460,7 @@ const pt: UiStrings = {
     sending: "A enviar...",
     successTitle: "Solicitação Enviada!",
     successText: "A sua solicitação foi enviada com sucesso. Entraremos em contacto em até 48h úteis.",
-    successCta: "Voltar aos Projetos",
+    successCta: "Voltar aos Projectos",
     sidebarTitle: "Outras Formas de Contacto",
     phoneLabel: "Telefone Geral",
     emailLabel: "E-mail Institucional",
@@ -747,7 +747,7 @@ export function getUi(locale: Locale): UiStrings {
   return DICTIONARIES[locale] ?? DICTIONARIES.pt;
 }
 
-/** Interpolação simples: t("{n} projetos", { n: 12 }) */
+/** Interpolação simples: t("{n} projectos", { n: 12 }) */
 export function t(template: string, vars: Record<string, string | number> = {}): string {
   return template.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? `{${k}}`));
 }

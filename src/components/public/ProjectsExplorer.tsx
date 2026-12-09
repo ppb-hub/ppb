@@ -17,7 +17,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import ApiImage from "./ApiImage";
-import ProgressBar from "./ProgressBar";
+// import ProgressBar from "./ProgressBar";
 import StatusBadge from "./StatusBadge";
 import { bi } from "@/lib/fields";
 import { catalogName } from "@/lib/api/public";
@@ -279,6 +279,7 @@ export default function ProjectsExplorer({
                 <div className="flex items-center gap-1.5 text-gray-500 dark:text-white/50 text-xs mb-3">
                   <MapPin size={11} aria-hidden="true" /> {catalogName(p.municipality, locale)}
                 </div>
+                {/*
                 <div className="mb-3">
                   <div className="flex justify-between text-xs mb-1">
                     <span className="text-gray-400 dark:text-white/50">{ui.projects.execLabel}</span>
@@ -286,6 +287,7 @@ export default function ProjectsExplorer({
                   </div>
                   <ProgressBar progress={p.progress} />
                 </div>
+                */}
                 {p.value_kz ? <div className="text-xs text-[#E8821A] font-semibold mb-4">{formatMoneyKz(p.value_kz)}</div> : null}
                 <Link
                   href={localizedHref(locale, "projects", p.slug)}
@@ -319,10 +321,10 @@ export default function ProjectsExplorer({
                 </div>
               </div>
               <div className="hidden sm:flex items-center gap-4 shrink-0">
-                <div className="w-24">
+                {/* <div className="w-24">
                   <div className="text-xs text-right mb-1 font-medium text-[#850b0b] dark:text-white">{p.progress}%</div>
                   <ProgressBar progress={p.progress} />
-                </div>
+                </div> */}
                 <Link
                   href={localizedHref(locale, "projects", p.slug)}
                   className="px-4 py-2 bg-[#850b0b] hover:bg-[#E8821A] text-white text-xs font-medium rounded-lg transition-colors"
@@ -442,7 +444,7 @@ export default function ProjectsExplorer({
       <Link
         href={`${localizedHref(locale, "contact")}`}
         aria-label={ui.projects.fabAria}
-        className="fixed bottom-6 right-6 w-14 h-14 bg-[#E8821A] hover:bg-[#c96d10] text-white rounded-full shadow-lg flex items-center justify-center transition-colors z-40"
+        className="fixed bottom-6 right-6 w-14 h-14 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white rounded-full shadow-lg flex items-center justify-center transition-colors z-40"
       >
         <MessageSquare size={22} />
       </Link>

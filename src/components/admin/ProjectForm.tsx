@@ -245,7 +245,7 @@ export default function ProjectForm({ projectId }: { projectId?: number }) {
       const payload = buildPayload();
       const saved = projectId ? await updateProject(projectId, payload) : await createProject(payload);
       toast("Projeto guardado.");
-      router.push(`/admin/projetos/${saved.id}`);
+      router.push(`/admin/projectos/${saved.id}`);
       router.refresh();
     } catch (e) {
       const err = e as { message?: string; fieldErrors?: Record<string, string> };
@@ -265,7 +265,7 @@ export default function ProjectForm({ projectId }: { projectId?: number }) {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">
-          <Link href="/admin/projetos" aria-label="Voltar" className="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-white/10 text-gray-500">
+          <Link href="/admin/projectos" aria-label="Voltar" className="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-white/10 text-gray-500">
             <ArrowLeft size={16} />
           </Link>
           <div className="min-w-0">
@@ -275,7 +275,7 @@ export default function ProjectForm({ projectId }: { projectId?: number }) {
           </div>
         </div>
         <div className="flex gap-2">
-          <Link href="/pt/projetos" target="_blank">
+          <Link href="/pt/projectos" target="_blank">
             <Btn variant="outline">Ver no site</Btn>
           </Link>
           <Btn onClick={save} loading={saving}>

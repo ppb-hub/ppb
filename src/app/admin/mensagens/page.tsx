@@ -127,7 +127,7 @@ export default function AdminMessagesPage() {
                 <td className="py-2.5 pr-4 text-xs">
                   <span className="bg-[#850b0b]/8 dark:bg-white/10 text-[#850b0b] dark:text-white/70 px-2 py-1 rounded-full">{m.interest_type || "—"}</span>
                 </td>
-                <td className="py-2.5 pr-4 text-xs text-gray-400 whitespace-nowrap">{new Date(m.created_at).toLocaleString("pt-PT")}</td>
+                <td className="py-2.5 pr-4 text-xs text-gray-400 whitespace-nowrap">{new Date(m.created_at).toLocaleString("pt-AO")}</td>
                 <td className="py-2.5 text-right">
                   <button
                     onClick={(e) => {
@@ -169,7 +169,7 @@ export default function AdminMessagesPage() {
                   <Info label="Município" value={detail.municipality ?? "—"} />
                   <Info label="Tipo de interesse" value={detail.interest_type ?? "—"} />
                   <Info label="Projeto" value={detail.project_title ?? "—"} />
-                  <Info label="Recebida" value={new Date(detail.created_at).toLocaleString("pt-PT")} />
+                  <Info label="Recebida" value={new Date(detail.created_at).toLocaleString("pt-AO")} />
                   {detail.ip_address ? <Info label="IP" value={detail.ip_address} /> : null}
                 </div>
                 <div className="bg-gray-50 dark:bg-white/5 rounded-xl p-4 whitespace-pre-line text-sm text-[#1a2332] dark:text-white/85 leading-relaxed border border-gray-100 dark:border-white/10">

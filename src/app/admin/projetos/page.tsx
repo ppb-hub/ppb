@@ -55,11 +55,11 @@ export default function AdminProjectsList() {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold text-[#850b0b] dark:text-white font-['Montserrat']">Projetos</h1>
+          <h1 className="text-2xl font-bold text-[#850b0b] dark:text-white font-['Montserrat']">Projectos</h1>
           <p className="text-xs text-gray-500 dark:text-white/50 mt-0.5">
           </p>
         </div>
-        <Link href="/admin/projetos/novo">
+        <Link href="/admin/projectos/novo">
           <Btn>
             <Plus size={15} aria-hidden="true" /> Novo projeto
           </Btn>
@@ -102,7 +102,7 @@ export default function AdminProjectsList() {
                 </td>
                 <td className="py-2.5 text-right whitespace-nowrap">
                   <div className="inline-flex gap-1">
-                    <Link href={`/admin/projetos/${p.id}`} aria-label="Editar" className="p-2 rounded-lg text-gray-500 hover:text-[#E8821A] hover:bg-[#E8821A]/10 transition-colors">
+                    <Link href={`/admin/projectos/${p.id}`} aria-label="Editar" className="p-2 rounded-lg text-gray-500 hover:text-[#E8821A] hover:bg-[#E8821A]/10 transition-colors">
                       <Pencil size={14} />
                     </Link>
                     <button onClick={() => setDeleting({ id: p.id, title: p.title_pt })} aria-label="Eliminar" className="p-2 rounded-lg text-gray-500 hover:text-[#E74C3C] hover:bg-[#E74C3C]/10 transition-colors">
@@ -119,7 +119,7 @@ export default function AdminProjectsList() {
       {deleting && (
         <Confirm
           title="Eliminar projeto"
-          text={`O projeto “${deleting.title}” e os seus objectivos, imagens e documentos serão eliminados definitivamente.`}
+          text={`O projeto “${deleting.title}” e os seus objetivos, imagens e documentos serão eliminados definitivamente.`}
           onClose={() => setDeleting(null)}
           onConfirm={remove}
         />

@@ -63,7 +63,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       ? heroImagesRes.data.map((image) => resolveAssetUrl(image.url) ?? image.url)
       : [heroImage];
 
-  const projectsUrl = localizedHref(locale, "projects");
+  const projectsUrl = localizedHref(locale, "opportunities");
   const contactUrl = localizedHref(locale, "contact");
 
   return (
@@ -149,7 +149,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           <p className="text-gray-500 dark:text-white/60 mb-8">{ui.home.alertText}</p>
           <Link
             href={contactUrl}
-            className="inline-flex items-center gap-2 bg-[#E8821A] hover:bg-[#c96d10] text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            className="inline-flex items-center gap-2 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white font-semibold px-6 py-3 rounded-xl transition-colors"
           >
             {ui.home.alertCta} <ChevronRight size={16} aria-hidden="true" />
           </Link>

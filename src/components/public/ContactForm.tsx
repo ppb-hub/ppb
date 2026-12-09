@@ -166,7 +166,7 @@ const ContactForm = memo(function ContactForm({
         </div>
         <h2 className="text-2xl font-bold text-[#850b0b] dark:text-white font-['Montserrat'] mb-3">{ui.contact.successTitle}</h2>
         <p className="text-gray-600 dark:text-white/70 max-w-md">{ui.contact.successText}</p>
-        <Link href={localizedHref(locale, "projects")} className="mt-6 inline-flex items-center gap-2 bg-[#E8821A] hover:bg-[#c96d10] text-white font-medium px-6 py-3 rounded-xl transition-colors">
+        <Link href={localizedHref(locale, "projects")} className="mt-6 inline-flex items-center gap-2 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white font-medium px-6 py-3 rounded-xl transition-colors">
           {ui.contact.successCta}
         </Link>
       </div>
@@ -294,7 +294,7 @@ const ContactForm = memo(function ContactForm({
           <button
             type="submit"
             disabled={loading}
-            className="w-full flex items-center justify-center gap-2 bg-[#E8821A] hover:bg-[#c96d10] disabled:opacity-70 text-white font-bold py-4 rounded-xl transition-colors text-base"
+            className="w-full flex items-center justify-center gap-2 bg-[#850b0b] hover:bg-[#E8821A] text-white disabled:opacity-70 text-white font-bold py-4 rounded-xl transition-colors text-base"
           >
             {loading ? (
               <>

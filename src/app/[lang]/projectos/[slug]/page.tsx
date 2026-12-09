@@ -16,7 +16,7 @@ import {
 import Breadcrumbs from "@/components/public/Breadcrumbs";
 import ApiImage from "@/components/public/ApiImage";
 import StatusBadge from "@/components/public/StatusBadge";
-import ProgressBar from "@/components/public/ProgressBar";
+// import ProgressBar from "@/components/public/ProgressBar";
 import ProjectGallery from "@/components/public/ProjectGallery";
 import ProjectActions from "@/components/public/ProjectActions";
 import { ApiErrorBox } from "@/components/public/ApiErrorBox";
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const locale = (LOCALES as readonly string[]).includes(lang) ? (lang as Locale) : DEFAULT_LOCALE;
   const project = await loadProject(slug);
   if (project === "error" || project === "notfound") {
-    return { title: locale === "pt" ? "Projeto não encontrado" : "Project not found", robots: { index: false, follow: false } };
+    return { title: locale === "pt" ? "Projecto não encontrado" : "Project not found", robots: { index: false, follow: false } };
   }
   const title = bi(project, "title", locale);
   const summary = bi(project, "summary", locale);
@@ -136,8 +136,8 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
             ) : null}
 
             {objectives.length > 0 && (
-              <section className="mb-8" aria-labelledby="objectivos">
-                <h2 id="objectivos" className="text-xl font-bold text-[#850b0b] dark:text-white font-['Montserrat'] mb-4">{ui.detail.objectives}</h2>
+              <section className="mb-8" aria-labelledby="objetivos">
+                <h2 id="objetivos" className="text-xl font-bold text-[#850b0b] dark:text-white font-['Montserrat'] mb-4">{ui.detail.objectives}</h2>
                 <ul className="space-y-2">
                   {objectives.map((obj) => (
                     <li key={obj.id} className="flex items-start gap-2.5 text-gray-600 dark:text-white/70">
@@ -250,13 +250,13 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                 {project.start_date ? <SidebarRow icon={<Calendar size={15} />} label={ui.detail.startDate} value={formatDate(project.start_date, locale)} /> : null}
                 {project.end_date ? <SidebarRow icon={<Calendar size={15} />} label={ui.detail.endDate} value={formatDate(project.end_date, locale)} /> : null}
 
-                <div className="pt-2">
+                {/* <div className="pt-2">
                   <div className="flex justify-between text-sm mb-1">
                     <span className="text-gray-500 dark:text-white/60">{ui.detail.progressLabel}</span>
                     <span className="font-bold text-[#850b0b] dark:text-white">{project.progress}%</span>
                   </div>
                   <ProgressBar progress={project.progress} />
-                </div>
+                </div> */}
 
                 {project.manager_phone || project.manager_email ? (
                   <div className="pt-2 space-y-1.5">
@@ -281,7 +281,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
               <div className="px-5 pb-5">
                 <Link
                   href={`${localizedHref(locale, "contact")}?projeto=${project.id}`}
-                  className="flex items-center justify-center gap-2 w-full bg-[#E8821A] hover:bg-[#c96d10] text-white font-semibold py-3 rounded-xl transition-colors text-sm"
+                  className="flex items-center justify-center gap-2 w-full bg-[#850b0b] hover:bg-[#E8821A] text-white font-semibold py-3 rounded-xl transition-colors text-sm"
                 >
                   {ui.detail.requestInfo} <ArrowRight size={15} aria-hidden="true" />
                 </Link>

@@ -208,16 +208,17 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
         ) : null}
 
         {/* CTA */}
-        <div className="text-center bg-[#F8F9FA] dark:bg-[#850b0b]/20 rounded-2xl p-8">
+        {/*<div className="text-center bg-[#F8F9FA] dark:bg-[#850b0b]/20 rounded-2xl p-8">
           <h3 className="text-xl font-bold text-[#850b0b] dark:text-white font-['Montserrat'] mb-3">{ui.about.ctaTitle}</h3>
           <p className="text-gray-600 dark:text-white/70 mb-5">{ui.about.ctaText}</p>
           <Link
             href={localizedHref(locale, "projects")}
-            className="inline-flex items-center gap-2 bg-[#E8821A] hover:bg-[#c96d10] text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            className="inline-flex items-center gap-2 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white font-semibold px-6 py-3 rounded-xl transition-colors"
           >
             {ui.about.ctaButton} <ChevronRight size={16} aria-hidden="true" />
           </Link>
         </div>
+        */}
       </div>
     </div>
   );

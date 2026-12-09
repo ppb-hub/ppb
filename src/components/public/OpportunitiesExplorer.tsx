@@ -563,7 +563,7 @@ export default function OpportunitiesExplorer({
       <Link
         href={localizedHref(locale, "contact")}
         aria-label={ui.projects.fabAria}
-        className="fixed bottom-6 right-6 w-14 h-14 bg-[#E8821A] hover:bg-[#c96d10] text-white rounded-full shadow-lg flex items-center justify-center transition-colors z-40"
+        className="fixed bottom-6 right-6 w-14 h-14 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white rounded-full shadow-lg flex items-center justify-center transition-colors z-40"
       >
         <MessageSquare size={22} />
       </Link>

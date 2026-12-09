@@ -213,7 +213,7 @@ export default function AdminCatalogPage() {
       {deleting && (
         <Confirm
           title="Eliminar linha do catálogo"
-          text={`“${deleting.name_pt || deleting.slug}” será removida. Projetos que a usem podem ficar sem esse valor.`}
+          text={`“${deleting.name_pt || deleting.slug}” será removida. Projectos que a usem podem ficar sem esse valor.`}
           onClose={() => setDeleting(null)}
           onConfirm={remove}
         />

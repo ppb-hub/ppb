@@ -45,7 +45,7 @@ export default function VideoEmbed({
           <p className="text-white/80 text-sm max-w-md drop-shadow">{ui.about.videoConsent}</p>
           <button
             onClick={grantConsent}
-            className="px-5 py-2.5 bg-[#E8821A] hover:bg-[#c96d10] text-white text-sm font-semibold rounded-xl transition-colors"
+            className="px-5 py-2.5 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white text-sm font-semibold rounded-xl transition-colors"
           >
             {ui.about.videoConsentBtn}
           </button>

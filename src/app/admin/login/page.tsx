@@ -99,7 +99,7 @@ function LoginForm() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full flex items-center justify-center gap-2 bg-[#E8821A] hover:bg-[#c96d10] disabled:opacity-70 text-white font-bold py-3.5 rounded-xl transition-colors"
+            className="w-full flex items-center justify-center gap-2 bg-[#850b0b] hover:bg-[#E8821A] text-white disabled:opacity-70 text-white font-bold py-3.5 rounded-xl transition-colors"
           >
             {loading ? (
               <>

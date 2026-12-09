@@ -45,7 +45,7 @@ const NAV = [
   {
     section: "Conteúdos",
     items: [
-      { href: "/admin/projetos", label: "Projetos", icon: FolderKanban },
+      { href: "/admin/projectos", label: "Projectos", icon: FolderKanban },
       { href: "/admin/atualizacoes", label: "Atualizações", icon: Newspaper },
       { href: "/admin/carousel", label: "Carousel da home", icon: Image },
       { href: "/admin/numeros", label: "Números da home", icon: BarChart3 },

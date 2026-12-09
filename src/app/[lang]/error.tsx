@@ -40,7 +40,7 @@ export default function LangError({
       <div className="flex gap-3">
         <button
           onClick={() => reset()}
-          className="px-6 py-3 bg-[#E8821A] hover:bg-[#c96d10] text-white font-semibold rounded-xl transition-colors"
+          className="px-6 py-3 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white font-semibold rounded-xl transition-colors"
         >
           {resolvedLocale === "pt" ? "Tentar novamente" : "Try again"}
         </button>

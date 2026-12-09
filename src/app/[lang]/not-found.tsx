@@ -18,7 +18,7 @@ export default async function LangNotFound({ params }: { params?: Promise<{ lang
           : "The address you accessed does not exist or the content was moved."}
       </p>
       <div className="flex gap-3">
-        <Link href={localizedHref(locale, "home")} className="px-6 py-3 bg-[#E8821A] hover:bg-[#c96d10] text-white font-semibold rounded-xl transition-colors">
+        <Link href={localizedHref(locale, "home")} className="px-6 py-3 bg-[#850b0b] hover:bg-[#E8821A] text-white text-white font-semibold rounded-xl transition-colors">
           {pt ? "Voltar ao Início" : "Back to Home"}
         </Link>
         <Link href={localizedHref(locale, "projects")} className="px-6 py-3 border border-gray-300 dark:border-white/20 text-[#850b0b] dark:text-white rounded-xl hover:bg-gray-50 dark:hover:bg-white/5">
