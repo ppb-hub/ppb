@@ -10,6 +10,7 @@ import {
   listCatalog,
   updateProject,
   uploadImage,
+  uploadFile,
   type CatalogName,
   type CatalogRow,
 } from "@/lib/api/admin";
@@ -477,7 +478,7 @@ export default function ProjectForm({ projectId }: { projectId?: number }) {
         fields={[
           { key: "name_pt", label: "Nome (PT)" },
           { key: "name_en", label: "Nome (EN)" },
-          { key: "file_url", label: "URL do ficheiro" },
+          { key: "file_url", label: "URL do ficheiro", type: "file" },
           { key: "size_kb", label: "Tamanho (KB)", type: "number" },
         ]}
       />
@@ -506,7 +507,7 @@ function NestedList({
   addLabel: string;
   rows: Row[];
   onChange: (rows: Row[]) => void;
-  fields: Array<{ key: string; label: string; type?: "number" | "image" }>;
+  fields: Array<{ key: string; label: string; type?: "number" | "image" | "file" }>;
 }) {
   return (
     <section className="bg-white dark:bg-[#850b0b]/30 rounded-2xl border border-gray-100 dark:border-white/10 p-5 space-y-3">
@@ -529,6 +530,16 @@ function NestedList({
                 f.type === "image" ? (
                   <div key={f.key} className="flex-1 min-w-[180px]">
                     <ImageUploadField
+                      value={String(row[f.key] ?? "")}
+                      onChange={(next) =>
+                        onChange(rows.map((r) => (r._key === row._key ? { ...r, [f.key]: next } : r)))
+                      }
+                      placeholder={f.label}
+                    />
+                  </div>
+                ) : f.type === "file" ? (
+                  <div key={f.key} className="flex-1 min-w-[180px]">
+                    <FileUploadField
                       value={String(row[f.key] ?? "")}
                       onChange={(next) =>
                         onChange(rows.map((r) => (r._key === row._key ? { ...r, [f.key]: next } : r)))
@@ -609,6 +620,43 @@ function ImageUploadField({ value, onChange, placeholder }: { value: string; onC
           <img src={previewUrl} alt="Pré-visualização" className="h-full w-full object-cover" />
         </div>
       ) : null}
+    </div>
+  );
+}
+
+function FileUploadField({ value, onChange, placeholder }: { value: string; onChange: (next: string) => void; placeholder?: string }) {
+  const [uploading, setUploading] = useState(false);
+
+  const onFile = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    setUploading(true);
+    try {
+      const url = await uploadFile(file);
+      onChange(normalizeAssetUrl(url) ?? url);
+      toast("Ficheiro carregado.");
+    } catch (e) {
+      toast(e instanceof Error ? e.message : "Erro ao carregar ficheiro", "err");
+    } finally {
+      setUploading(false);
+      event.target.value = "";
+    }
+  };
+
+  return (
+    <div className="flex items-center gap-2">
+      <input
+        type="text"
+        className={inputCls}
+        value={value}
+        placeholder={placeholder}
+        onChange={(e) => onChange(normalizeAssetUrl(e.target.value) ?? e.target.value)}
+      />
+      <label className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-gray-200 bg-white px-2.5 py-2 text-xs font-medium text-[#850b0b] hover:bg-gray-50 dark:border-white/10 dark:bg-[#850b0b]/20 dark:text-white">
+        <Plus size={12} />
+        {uploading ? "A enviar..." : "Upload"}
+        <input type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,image/*" className="hidden" onChange={onFile} />
+      </label>
     </div>
   );
 }

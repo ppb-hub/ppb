@@ -210,28 +210,20 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
               </section>
             )}
 
-            {/* Localização — sem mapa embed (API não serve tiles); link externo quando há coordenadas */}
-            <section className="mb-8" aria-labelledby="local">
-              <h2 id="local" className="text-xl font-bold text-[#850b0b] dark:text-white font-['Montserrat'] mb-4">{ui.detail.location}</h2>
-              <div className="rounded-2xl overflow-hidden h-56 bg-[#850b0b]/10 dark:bg-white/5 flex items-center justify-center border border-gray-100 dark:border-white/10">
-                <div className="text-center text-gray-400 dark:text-white/40">
-                  <MapPin size={32} className="mx-auto mb-2 text-[#E8821A]" aria-hidden="true" />
-                  {project.location ? <p className="text-sm">{project.location}</p> : null}
-                  {project.lat != null && project.lng != null ? (
-                    <a
-                      href={`https://www.openstreetmap.org/?mlat=${project.lat}&mlon=${project.lng}#map=15/${project.lat}/${project.lng}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-block text-sm text-[#E8821A] hover:underline mt-1"
-                    >
-                      {ui.detail.mapLink}
-                    </a>
-                  ) : (
-                    <p className="text-xs mt-1">{ui.detail.mapNote}</p>
-                  )}
+            {project.lat != null && project.lng != null ? (
+              <section className="mb-8" aria-labelledby="local">
+                <h2 id="local" className="text-xl font-bold text-[#850b0b] dark:text-white font-['Montserrat'] mb-4">{ui.detail.location}</h2>
+                <div className="rounded-2xl overflow-hidden h-56 w-full border border-gray-100 dark:border-white/10 bg-[#850b0b]/10 dark:bg-white/5">
+                  <iframe
+                    title={`${ui.detail.location}: ${project.location || title}`}
+                    src={`https://www.openstreetmap.org/export/embed.html?bbox=${project.lng - 0.008}%2C${project.lat - 0.008}%2C${project.lng + 0.008}%2C${project.lat + 0.008}&layer=mapnik&marker=${project.lat}%2C${project.lng}`}
+                    className="w-full h-full border-0"
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
                 </div>
-              </div>
-            </section>
+              </section>
+            ) : null}
           </div>
 
           {/* Sidebar — Resumo Executivo com dados reais */}

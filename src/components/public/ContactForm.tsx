@@ -351,12 +351,14 @@ const ContactForm = memo(function ContactForm({
           </div>
         </div>
 
-        <div className="rounded-2xl overflow-hidden h-48 bg-[#850b0b]/10 dark:bg-white/5 flex items-center justify-center border border-gray-100 dark:border-white/10">
-          <div className="text-center text-gray-400 dark:text-white/40">
-            <MapPin size={28} className="mx-auto mb-2 text-[#E8821A]" aria-hidden="true" />
-            <p className="text-sm">{ui.contact.mapTitle}</p>
-            <p className="text-xs mt-1">{ui.contact.mapNote}</p>
-          </div>
+        <div className="rounded-2xl overflow-hidden h-48 w-full border border-gray-100 dark:border-white/10 bg-[#F8F9FA] dark:bg-white/5">
+          <iframe
+            title={ui.contact.mapTitle}
+            src="https://www.openstreetmap.org/export/embed.html?bbox=13.390226562800187%2C-12.588050146159965%2C13.405226562800187%2C-12.568050146159965&layer=mapnik&marker=-12.578050146159965%2C13.397726562800187"
+            className="w-full h-full border-0"
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+          />
         </div>
 
         <div className="bg-[#850b0b] rounded-2xl p-5 text-center">
